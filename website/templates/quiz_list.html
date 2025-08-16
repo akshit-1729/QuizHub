@@ -1,0 +1,34 @@
+{% extends "base.html" %} 
+{% block title %}Quiz Lists{% endblock %} 
+{% block content%}
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="../static/js/quiz_list.js"></script>
+
+<link rel="stylesheet" href="../static/css/quiz_list.css">
+
+<div class="create-outer-card"></div>
+
+<div class="outer-card">
+    <h1 class="text-center">Quiz List</h1>
+    <div class="inner-card">
+        {% if all_quizes %}
+            {% for quiz in all_quizes %}
+                <div class="card" data-quiz-id="{{quiz.id}}" onclick="sendQuizDataToFlask('{{ quiz.id }}')">
+                    Quiz ID: {{ quiz.id }}<br>
+                    Quiz Name: {{ quiz.name }}<br>
+                    Quiz Description: {{ quiz.description }}
+                </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+
+
+{% endblock %}
+

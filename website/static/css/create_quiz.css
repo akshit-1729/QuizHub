@@ -1,0 +1,79 @@
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    font-family: 'Arial', sans-serif;
+}
+
+.create-quiz-container {
+    margin-top: 50px;
+}
+
+.form-container {
+    max-width: 900px;
+    margin: auto;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+.form-container label {
+    font-weight: bold;
+    color: #555;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.navbar {
+    background: linear-gradient(to right, #3498db, #8e44ad);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.navbar-toggler {
+    border-color: #ffffff;
+}
+
+.navbar-toggler-icon {
+    background-color: #ffffff;
+}
+
+.question-container {
+    margin-top: 20px;
+}
+
+.question-card {
+    border: 1px solid #000;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.question-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.remove-question {
+    color: tomato;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.remove-question:hover {
+    color: #ff6666;
+}

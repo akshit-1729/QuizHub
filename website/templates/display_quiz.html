@@ -1,0 +1,63 @@
+{% extends "base.html" %} 
+{% block title %}Taking {{quiz.quiz_name}}{% endblock %} 
+{% block content%}
+	<link rel="stylesheet" href="../static/css/display_quiz.css">
+
+<div class="container take-quiz-container">
+    <h1 class="text-center">Take Quiz</h1>
+
+    <input type="hidden" id="quizID" value="{{ quiz.id }}">
+
+    <div class="quiz-container" id="quizContainer">
+
+        {% for question in quiz.question_set.questions %}
+            <div class="form-group question-card">
+                <label for="question{{ loop.index }}" class="mb-3 h4">{{ loop.index }}. {{ question.question_text }}</label>
+        
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="answer{{ loop.index }}" id="answer{{ loop.index }}A" value="A" required>
+                    <label class="form-check-label" for="answer{{ loop.index }}A">
+                        A. {{ question.answer_choices[0] }}
+                    </label>
+                </div>
+        
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="answer{{ loop.index }}" id="answer{{ loop.index }}B" value="B">
+                    <label class="form-check-label" for="answer{{ loop.index }}B">
+                        B. {{ question.answer_choices[1] }}
+                    </label>
+                </div>
+        
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="answer{{ loop.index }}" id="answer{{ loop.index }}C" value="C">
+                    <label class="form-check-label" for="answer{{ loop.index }}C">
+                        C. {{ question.answer_choices[2] }}
+                    </label>
+                </div>
+        
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="answer{{ loop.index }}" id="answer{{ loop.index }}D" value="D">
+                    <label class="form-check-label" for="answer{{ loop.index }}D">
+                        D. {{ question.answer_choices[3] }}
+                    </label>
+                </div>
+            </div>
+        {% endfor %}
+
+        <div class="d-flex justify-content-between align-items-center mt-3">
+            <button type="submit" class="btn btn-submit" onclick="EvaluateMarks()">Submit Answers</button>
+            <div class="form-group">
+                <label for="marks">Your Marks:</label>
+                <input type="text" class="form-control" id="marks" readonly>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="../static/js/display_quiz.js"></script>
+
+{% endblock %}

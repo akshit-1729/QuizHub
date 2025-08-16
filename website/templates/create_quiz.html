@@ -1,0 +1,28 @@
+{% extends "base.html" %} 
+{% block title %}Create Quiz{% endblock %} 
+{% block content%}
+<div class="container create-quiz-container">
+    <h1 class="text-center">Create Quiz</h1>
+
+    <div class="form-container">
+        <form id="quizForm">
+            <div class="form-group">
+                <label for="quizTitle">Quiz Title</label>
+                <input type="text" class="form-control" id="quizTitle" name="quizTitle" placeholder="Enter quiz title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="quizDescription">Quiz Description</label>
+                <textarea class="form-control" id="quizDescription" name="quizDescription" rows="3" placeholder="Enter quiz description" required></textarea>
+            </div>
+
+            <div class="question-container" id="questionSection1"></div>
+            <button type="button" class="btn btn-primary mt-3" onclick="addQuestion()">+ Add Question</button>
+            <button type="submit" class="btn btn-primary mt-3" >Create Quiz</button>
+            
+        </form>
+    </div>
+</div>
+<script src="../static/js/create_quiz.js"></script>
+
+{% endblock %}

@@ -1,0 +1,69 @@
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    font-family: 'Arial', sans-serif;
+}
+.take-quiz-container {
+    margin-top: 50px;
+}
+.quiz-container {
+    max-width: 800px;
+    margin: auto;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: left;
+}
+.quiz-container label {
+    font-weight: bold;
+    color: #555;
+}
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+.navbar {
+    background: linear-gradient(to right, #3498db, #8e44ad);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+    color: #ffffff;
+    font-weight: bold;
+}
+.navbar-toggler {
+    border-color: #ffffff;
+}
+.navbar-toggler-icon {
+    background-color: #ffffff;
+}
+.question-container {
+    margin-top: 20px;
+}
+.question-card {
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+.question-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.form-check {
+    margin-bottom: 10px;
+}
+.btn-submit {
+    background-color: #3b58f8;
+    border-color: #4caf50;
+    color: #fff;
+}
+.btn-submit:hover {
+    background-color: #2437ff;
+    border-color: #45a049;
+    color: #fff;
+}
